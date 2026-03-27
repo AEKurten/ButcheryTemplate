@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/Aubrey/.claude/plugins/marketplaces/ui-ux-pro-max-skill/**)",
+      "Bash(python skills/ui-ux-pro-max/scripts/search.py \"premium butchery meat shop ecommerce bold luxury\" --design-system -p \"PrimeCuts Butchery\")",
+      "Bash(python src/ui-ux-pro-max/scripts/search.py \"dark bold meat butchery high-contrast\" --domain color)",
+      "Bash(python src/ui-ux-pro-max/scripts/search.py \"premium ecommerce luxury dark\" --domain style -n 3)"
+    ]
+  }
+}

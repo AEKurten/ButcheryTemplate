@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;0,6..96,700;0,6..96,800;0,6..96,900;1,6..96,400;1,6..96,700&family=Jost:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-bodoni: 'Bodoni Moda', Georgia, serif;
+  --font-jost: 'Jost', system-ui, sans-serif;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: #121212;
+    color: #F5E6D3;
+    font-family: var(--font-jost);
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-bodoni);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+  }
+
+  ::selection {
+    background-color: #8B0000;
+    color: #F5E6D3;
+  }
+
+  :focus-visible {
+    outline: 2px solid #D4AF37;
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center gap-2 bg-brand-red hover:bg-brand-red-light text-brand-cream font-sans font-600 text-sm tracking-wider uppercase px-7 py-3.5 transition-all duration-200 ease-spring cursor-pointer;
+    clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px));
+  }
+
+  .btn-primary:hover {
+    box-shadow: 0 0 30px rgba(196, 30, 58, 0.55);
+    transform: translateY(-1px);
+  }
+
+  .btn-primary:active {
+    transform: translateY(0px) scale(0.98);
+  }
+
+  .btn-gold {
+    @apply inline-flex items-center gap-2 bg-brand-gold hover:bg-brand-gold-light text-brand-black font-sans font-600 text-sm tracking-wider uppercase px-7 py-3.5 transition-all duration-200 ease-spring cursor-pointer;
+    clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px));
+  }
+
+  .btn-gold:hover {
+    box-shadow: 0 0 30px rgba(212, 175, 55, 0.4);
+    transform: translateY(-1px);
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center gap-2 border border-brand-cream/30 hover:border-brand-gold text-brand-cream hover:text-brand-gold font-sans font-500 text-sm tracking-wider uppercase px-7 py-3.5 transition-all duration-200 cursor-pointer;
+  }
+
+  .section-heading {
+    @apply font-serif text-4xl md:text-5xl lg:text-6xl text-brand-cream font-bold;
+  }
+
+  .section-subheading {
+    @apply font-serif text-2xl md:text-3xl text-brand-cream font-semibold;
+  }
+
+  .gold-line {
+    @apply w-16 h-0.5 bg-brand-gold;
+  }
+
+  .card-surface {
+    @apply bg-surface-card border border-white/5 rounded-sm;
+  }
+
+  .tag-badge {
+    @apply inline-block bg-brand-red text-brand-cream text-xs font-sans font-600 tracking-widest uppercase px-2.5 py-1;
+  }
+
+  .tag-gold {
+    @apply inline-block bg-brand-gold text-brand-black text-xs font-sans font-600 tracking-widest uppercase px-2.5 py-1;
+  }
+}
+
+@layer utilities {
+  .font-600 {
+    font-weight: 600;
+  }
+
+  .font-500 {
+    font-weight: 500;
+  }
+
+  .text-shadow-lg {
+    text-shadow: 0 2px 20px rgba(0, 0, 0, 0.8);
+  }
+
+  .bg-noise {
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
