@@ -84,7 +84,7 @@ function ProductsContent() {
                   onClick={() => setActiveCategory(key)}
                   className={`flex-shrink-0 px-4 py-2 text-xs font-sans font-600 tracking-wide uppercase transition-all duration-200 cursor-pointer focus-visible:outline-offset-2 ${
                     activeCategory === key
-                      ? "bg-brand-red text-brand-cream"
+                      ? "bg-brand-red text-brand-black"
                       : "bg-surface-card text-brand-cream/50 hover:text-brand-cream border border-white/5 hover:border-white/15"
                   }`}
                 >

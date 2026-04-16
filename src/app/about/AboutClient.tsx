@@ -7,7 +7,7 @@ import { Award, Leaf, Shield, Users } from "lucide-react";
 import CTASection from "@/components/CTASection";
 
 const milestones = [
-  { year: "1998", event: "Founded by Jan van Niekerk in Johannesburg South." },
+  { year: "1998", event: "Founded by Jan van Niekerk in Vanderbijlpark South." },
   { year: "2003", event: "Expanded to full butchery range including boerewors production." },
   { year: "2010", event: "Partnered with Karoo farms for exclusive lamb sourcing." },
   { year: "2018", event: "Second generation takes over — raises the bar even higher." },
@@ -60,7 +60,7 @@ export default function AboutClient() {
             >
               <Image
                 src="https://images.unsplash.com/photo-1551615593-ef5fe247e8f7?w=800&q=85"
-                alt="PrimeCuts butchery interior"
+                alt="Triptiek butchery interior"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"
@@ -81,7 +81,7 @@ export default function AboutClient() {
               </h2>
               <div className="space-y-4 font-sans text-brand-cream/60 text-base leading-relaxed">
                 <p>
-                  PrimeCuts was born in 1998 when Jan van Niekerk quit his corporate job to do
+                  Triptiek was born in 1998 when Jan van Niekerk quit his corporate job to do
                   something that mattered. He had grown up watching his father cut meat with
                   precision and pride — and he wanted to carry that tradition forward.
                 </p>
@@ -92,7 +92,7 @@ export default function AboutClient() {
                 <p>
                   We source our beef from accredited South African farms, our lamb from the
                   Karoo, and our chicken from free-range local producers. No shortcuts. No
-                  compromise. That is the PrimeCuts guarantee.
+                  compromise. That is the Triptiek guarantee.
                 </p>
               </div>
               <Link href="/contact" className="btn-primary mt-8 inline-flex">

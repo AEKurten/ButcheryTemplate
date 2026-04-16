@@ -112,7 +112,7 @@ export default function ProductCard({ product, index = 0 }: Props) {
             href={buildWhatsAppLink(`${product.name} (${selectedWeight})`)}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-2 bg-brand-red hover:bg-brand-red-light text-brand-cream px-4 py-2.5 text-xs font-sans font-600 tracking-wider uppercase transition-all duration-200 hover:shadow-red cursor-pointer focus-visible:outline-offset-2"
+            className="flex items-center gap-2 bg-brand-red hover:bg-brand-red-light text-brand-black px-4 py-2.5 text-xs font-sans font-600 tracking-wider uppercase transition-all duration-200 hover:shadow-red cursor-pointer focus-visible:outline-offset-2"
             aria-label={`Order ${product.name} via WhatsApp`}
           >
             <ShoppingBag size={13} aria-hidden="true" />

@@ -55,7 +55,7 @@ export default function WhyChooseUs() {
           className="max-w-xl mb-16"
         >
           <span className="font-sans text-brand-red text-xs tracking-[0.3em] uppercase font-600 mb-4 block">
-            Why PrimeCuts
+            Why Triptiek
           </span>
           <h2 className="section-heading mb-4">
             Not Just a Butchery.
@@ -64,7 +64,7 @@ export default function WhyChooseUs() {
           </h2>
           <div className="gold-line mb-4" />
           <p className="font-sans text-brand-cream/55 text-base leading-relaxed">
-            We do not cut corners. We cut meat. And we do it better than anyone in Johannesburg.
+            We do not cut corners. We cut meat. And we do it better than anyone in Vanderbijlpark.
           </p>
         </motion.div>
 

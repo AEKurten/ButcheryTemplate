@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, Phone } from "lucide-react";
@@ -45,18 +46,15 @@ export default function Navbar() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16 md:h-20">
             {/* Logo */}
-            <Link href="/" className="group flex items-center gap-3 focus-visible:outline-offset-4">
-              <div className="w-9 h-9 bg-brand-red flex items-center justify-center flex-shrink-0">
-                <span className="font-serif text-brand-cream font-bold text-lg leading-none">P</span>
-              </div>
-              <div className="flex flex-col">
-                <span className="font-serif text-brand-cream text-lg font-bold leading-tight tracking-tight group-hover:text-brand-gold transition-colors duration-200">
-                  PrimeCuts
-                </span>
-                <span className="font-sans text-brand-gold text-[10px] tracking-[0.25em] uppercase leading-none">
-                  Butchery
-                </span>
-              </div>
+            <Link href="/" className="group focus-visible:outline-offset-4" aria-label="Triptiek Butchery home">
+              <Image
+                src="/logo_final.png"
+                alt="Triptiek Butchery"
+                width={200}
+                height={96}
+                priority
+                className="h-11 w-auto [filter:invert(1)_sepia(1)_saturate(5)_hue-rotate(355deg)] group-hover:opacity-75 transition-opacity duration-200"
+              />
             </Link>
 
             {/* Desktop Nav */}
@@ -104,7 +102,7 @@ export default function Navbar() {
                 aria-label="Order via WhatsApp"
               >
                 Order Now
-              </a>
+</a>
             </div>
 
             {/* Mobile Menu Button */}
@@ -141,7 +139,13 @@ export default function Navbar() {
               className="fixed right-0 top-0 bottom-0 z-50 w-72 bg-surface-elevated border-l border-white/5 flex flex-col md:hidden"
             >
               <div className="flex items-center justify-between p-5 border-b border-white/5">
-                <span className="font-serif text-brand-cream text-lg font-bold">Menu</span>
+                <Image
+                  src="/logo_final.png"
+                  alt="Triptiek Butchery"
+                  width={120}
+                  height={58}
+                  className="h-8 w-auto [filter:invert(1)_sepia(1)_saturate(5)_hue-rotate(355deg)]"
+                />
                 <button
                   onClick={() => setIsOpen(false)}
                   className="w-9 h-9 flex items-center justify-center text-brand-cream/60 hover:text-brand-cream cursor-pointer"

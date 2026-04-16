@@ -43,7 +43,7 @@ export default function AdminPage() {
             </div>
             <div>
               <span className="font-sans text-brand-cream text-sm font-600">Admin Panel</span>
-              <span className="font-sans text-brand-cream/30 text-xs block">PrimeCuts Butchery</span>
+              <span className="font-sans text-brand-cream/30 text-xs block">Triptiek Butchery</span>
             </div>
           </div>
           <a
@@ -97,7 +97,7 @@ export default function AdminPage() {
               onClick={() => setTab(t)}
               className={`px-5 py-2.5 font-sans text-sm font-600 tracking-wide uppercase transition-all duration-200 cursor-pointer focus-visible:outline-offset-2 ${
                 tab === t
-                  ? "bg-brand-red text-brand-cream"
+                  ? "bg-brand-red text-brand-black"
                   : "bg-surface-card text-brand-cream/50 hover:text-brand-cream border border-white/5"
               }`}
             >

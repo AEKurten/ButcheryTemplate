@@ -59,7 +59,7 @@ export default function HeroSection() {
             <div className="flex items-center gap-2 bg-brand-red/20 border border-brand-red/30 px-3 py-1.5">
               <Flame size={12} className="text-brand-red" aria-hidden="true" />
               <span className="font-sans text-xs text-brand-cream/80 tracking-widest uppercase font-500">
-                Est. 1998 · Johannesburg
+                Est. 1998 · Vanderbijlpark
               </span>
             </div>
           </motion.div>

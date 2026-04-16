@@ -79,7 +79,7 @@ export default function ContactClient() {
                     label: "Address",
                     content: (
                       <p className="font-sans text-brand-cream/55 text-sm leading-relaxed">
-                        123 Main Road<br />Johannesburg South, 2190
+                        123 Main Road<br />Vanderbijlpark South, 2190
                       </p>
                     ),
                   },
@@ -100,10 +100,10 @@ export default function ContactClient() {
                     label: "Email",
                     content: (
                       <a
-                        href="mailto:orders@primecuts.co.za"
+                        href="mailto:info@triptiek.co.za"
                         className="font-sans text-brand-cream/55 hover:text-brand-gold text-sm transition-colors duration-200"
                       >
-                        orders@primecuts.co.za
+                        info@triptiek.co.za
                       </a>
                     ),
                   },
@@ -148,7 +148,7 @@ export default function ContactClient() {
             >
               <div className="relative aspect-[4/3] lg:aspect-auto lg:h-full min-h-[350px] overflow-hidden border border-white/10">
                 <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d28735.555!2d28.0473!3d-26.2041!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e950c68f0406a51%3A0x238ac9d9b1d34041!2sJohannesburg%2C%20South%20Africa!5e0!3m2!1sen!2sza!4v1600000000000"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d28735.555!2d28.0473!3d-26.2041!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e950c68f0406a51%3A0x238ac9d9b1d34041!2sVanderbijlpark%2C%20South%20Africa!5e0!3m2!1sen!2sza!4v1600000000000"
                   width="100%"
                   height="100%"
                   style={{

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Phone, MapPin, Clock, Mail } from "lucide-react";
 import { buildWhatsAppLink } from "@/lib/data";
 
@@ -27,21 +28,17 @@ export default function Footer() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 md:gap-12">
           {/* Brand column */}
           <div className="sm:col-span-2 lg:col-span-1">
-            <Link href="/" className="flex items-center gap-3 mb-5 group">
-              <div className="w-9 h-9 bg-brand-red flex items-center justify-center flex-shrink-0">
-                <span className="font-serif text-brand-cream font-bold text-lg leading-none">P</span>
-              </div>
-              <div>
-                <div className="font-serif text-brand-cream text-lg font-bold leading-tight">
-                  PrimeCuts
-                </div>
-                <div className="font-sans text-brand-gold text-[10px] tracking-[0.25em] uppercase">
-                  Butchery
-                </div>
-              </div>
+            <Link href="/" className="group inline-block mb-5 focus-visible:outline-offset-4" aria-label="Triptiek Butchery home">
+              <Image
+                src="/logo_final.png"
+                alt="Triptiek Butchery"
+                width={200}
+                height={96}
+                className="h-14 w-auto [filter:invert(1)_sepia(1)_saturate(5)_hue-rotate(355deg)] group-hover:opacity-75 transition-opacity duration-200"
+              />
             </Link>
             <p className="font-sans text-brand-cream/45 text-sm leading-relaxed mb-6">
-              Premium cuts. No compromise. Serving Johannesburg since 1998.
+              Premium cuts. No compromise. Serving Vanderbijlpark since 1998.
               Fresh daily. Braai ready.
             </p>
             <a
@@ -110,7 +107,7 @@ export default function Footer() {
               <li className="flex items-start gap-3">
                 <MapPin size={14} className="text-brand-gold mt-0.5 flex-shrink-0" aria-hidden="true" />
                 <span className="font-sans text-brand-cream/50 text-sm leading-relaxed">
-                  123 Main Road, Johannesburg South, 2190
+                  123 Main Road, Vanderbijlpark South, 2190
                 </span>
               </li>
               <li className="flex items-center gap-3">
@@ -125,10 +122,10 @@ export default function Footer() {
               <li className="flex items-center gap-3">
                 <Mail size={14} className="text-brand-gold flex-shrink-0" aria-hidden="true" />
                 <a
-                  href="mailto:orders@primecuts.co.za"
+                  href="mailto:info@triptiek.co.za"
                   className="font-sans text-brand-cream/50 hover:text-brand-cream text-sm transition-colors duration-200"
                 >
-                  orders@primecuts.co.za
+                  info@triptiek.co.za
                 </a>
               </li>
               <li className="flex items-start gap-3">
@@ -148,11 +145,11 @@ export default function Footer() {
       <div className="border-t border-white/5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="font-sans text-brand-cream/25 text-xs">
-            © {new Date().getFullYear()} PrimeCuts Butchery. All rights reserved.
+            © {new Date().getFullYear()} TRIPTIEK BUTCHERY. All rights reserved.
           </p>
           <div className="flex items-center gap-1">
-            <span className="font-sans text-brand-cream/25 text-xs">Built for</span>
-            <span className="font-serif text-brand-gold/60 text-xs italic ml-1">Johannesburg&apos;s finest</span>
+            <span className="font-sans text-brand-cream/25 text-xs">Fresh daily.</span>
+            <span className="font-sans text-brand-red/50 text-xs ml-1 tracking-wider uppercase font-600">Braai Ready.</span>
           </div>
         </div>
       </div>

@@ -39,8 +39,8 @@
   }
 
   ::selection {
-    background-color: #8B0000;
-    color: #F5E6D3;
+    background-color: #F5A800;
+    color: #121212;
   }
 
   :focus-visible {
@@ -52,12 +52,12 @@
 
 @layer components {
   .btn-primary {
-    @apply inline-flex items-center gap-2 bg-brand-red hover:bg-brand-red-light text-brand-cream font-sans font-600 text-sm tracking-wider uppercase px-7 py-3.5 transition-all duration-200 ease-spring cursor-pointer;
+    @apply inline-flex items-center gap-2 bg-brand-red hover:bg-brand-red-light text-brand-black font-sans font-600 text-sm tracking-wider uppercase px-7 py-3.5 transition-all duration-200 ease-spring cursor-pointer;
     clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px));
   }
 
   .btn-primary:hover {
-    box-shadow: 0 0 30px rgba(196, 30, 58, 0.55);
+    box-shadow: 0 0 30px rgba(245, 168, 0, 0.55);
     transform: translateY(-1px);
   }
 
@@ -96,7 +96,7 @@
   }
 
   .tag-badge {
-    @apply inline-block bg-brand-red text-brand-cream text-xs font-sans font-600 tracking-widest uppercase px-2.5 py-1;
+    @apply inline-block bg-brand-red text-brand-black text-xs font-sans font-600 tracking-widest uppercase px-2.5 py-1;
   }
 
   .tag-gold {

@@ -6,36 +6,36 @@ import WhatsAppFloat from "@/components/WhatsAppFloat";
 
 export const metadata: Metadata = {
   title: {
-    default: "PrimeCuts Butchery | Premium Cuts. No Compromise.",
-    template: "%s | PrimeCuts Butchery",
+    default: "Triptiek Butchery | Premium Cuts. No Compromise.",
+    template: "%s | Triptiek Butchery",
   },
   description:
-    "Johannesburg's premium butchery. Fresh daily cuts, Karoo lamb, free-range chicken, house-made boerewors. Order via WhatsApp for same-day collection.",
+    "Vanderbijlpark's premium butchery. Fresh daily cuts, Karoo lamb, free-range chicken, house-made boerewors. Order via WhatsApp for same-day collection.",
   keywords: [
     "butchery near me",
-    "Johannesburg butchery",
-    "fresh meat Johannesburg",
+    "Vanderbijlpark butchery",
+    "fresh meat Vanderbijlpark",
     "braai meat",
     "Karoo lamb",
     "boerewors",
-    "PrimeCuts",
+    "Triptiek",
   ],
-  authors: [{ name: "PrimeCuts Butchery" }],
-  creator: "PrimeCuts Butchery",
+  authors: [{ name: "Triptiek Butchery" }],
+  creator: "Triptiek Butchery",
   openGraph: {
     type: "website",
     locale: "en_ZA",
-    url: "https://primecuts.co.za",
-    siteName: "PrimeCuts Butchery",
-    title: "PrimeCuts Butchery | Premium Cuts. No Compromise.",
+    url: "https://triptiek.co.za",
+    siteName: "Triptiek Butchery",
+    title: "Triptiek Butchery | Premium Cuts. No Compromise.",
     description:
-      "Johannesburg's premium butchery. Fresh daily. Braai ready. Order via WhatsApp.",
+      "Vanderbijlpark's premium butchery. Fresh daily. Braai ready. Order via WhatsApp.",
     images: [
       {
         url: "https://images.unsplash.com/photo-1558030006-450675393462?w=1200&q=85",
         width: 1200,
         height: 630,
-        alt: "PrimeCuts Butchery — Premium Cuts",
+        alt: "Triptiek Butchery — Premium Cuts",
       },
     ],
   },

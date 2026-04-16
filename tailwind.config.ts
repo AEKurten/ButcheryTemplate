@@ -10,9 +10,9 @@ const config: Config = {
     extend: {
       colors: {
         brand: {
-          red: "#C41E3A",
-          "red-light": "#D4253D",
-          "red-dark": "#A01830",
+          red: "#F5A800",
+          "red-light": "#FFB800",
+          "red-dark": "#D49000",
           black: "#121212",
           cream: "#F5E6D3",
           "cream-dark": "#E8D5BE",
@@ -54,7 +54,7 @@ const config: Config = {
       },
       boxShadow: {
         gold: "0 0 30px rgba(212, 175, 55, 0.25)",
-        red: "0 0 30px rgba(196, 30, 58, 0.45)",
+        red: "0 0 30px rgba(245, 168, 0, 0.5)",
         "card-hover": "0 20px 60px rgba(0,0,0,0.5), 0 0 0 1px rgba(212,175,55,0.15)",
       },
       transitionTimingFunction: {
